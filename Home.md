@@ -13,7 +13,7 @@ _Description: Before saving the measure it uses the old measure of that type to 
 
 _Parameters: personId, measure_
 
-Request:
+Request Example:
 ``` 
 <soap:Envelope
 xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
@@ -32,7 +32,7 @@ soap:encodingStyle="http://www.w3.org/2001/12/soap-encoding">
 </soap:Body>
 </soap:Envelope>
 ```
-Response:
+Response Example:
 ``` 
 <?xml version='1.0' encoding='UTF-8'?>
 <S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
